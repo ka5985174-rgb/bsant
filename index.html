@@ -2,421 +2,79 @@
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#fff8ea">
-  <meta name="description" content="رسالة شكر وتشجيع لبسنت — كلمات طيبة تذكّرك بقيمتك وبقدرتك على الاستمرار.">
-  <title>شكرًا يا بسنت</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff8f1">
+  <meta name="description" content="رسالة شكر وتقدير لصديقة غالية اسمها بسنت.">
+  <title>رسالة شكر لبسنت 🤍</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    :root {
-      color-scheme: light;
-      --bg: #fff8ea;
-      --paper: #fffdf7;
-      --ink: #173f46;
-      --muted: #587078;
-      --teal: #0f766e;
-      --teal-dark: #0b5d57;
-      --sun: #ffb32c;
-      --coral: #f4734d;
-      --line: rgba(23, 63, 70, .12);
-      --shadow: 0 18px 55px rgba(23, 63, 70, .10);
-      --radius: 28px;
-      font-synthesis: none;
-    }
-    *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      min-height: 100svh;
-      margin: 0;
-      overflow-x: hidden;
-      color: var(--ink);
-      background:
-        radial-gradient(circle at 8% 12%, rgba(255,179,44,.15), transparent 24rem),
-        radial-gradient(circle at 95% 75%, rgba(244,115,77,.10), transparent 22rem),
-        var(--bg);
-      font: 400 1.08rem/1.9 "Tajawal", sans-serif;
-      text-align: center;
-    }
-    button, a { font: inherit; }
-    button:focus-visible, a:focus-visible {
-      outline: 3px solid var(--coral);
-      outline-offset: 4px;
-    }
-    a { color: inherit; }
-    .site-nav {
-      position: relative;
-      z-index: 5;
-      display: none;
-      width: min(100% - 28px, 900px);
-      margin: 18px auto 0;
-      padding: 9px;
-      align-items: center;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 6px;
-      border: 1px solid var(--line);
-      border-radius: 999px;
-      background: rgba(255,253,247,.82);
-      box-shadow: 0 8px 28px rgba(23,63,70,.06);
-      backdrop-filter: blur(14px);
-    }
-    .site-nav.visible { display: flex; }
-    .site-nav a {
-      padding: 7px 16px;
-      border-radius: 999px;
-      color: var(--muted);
-      font-size: .96rem;
-      font-weight: 800;
-      text-decoration: none;
-      transition: background .2s ease, color .2s ease, transform .2s ease;
-    }
-    .site-nav a:hover { transform: translateY(-2px); color: var(--teal); }
-    .site-nav a[aria-current="page"] { color: white; background: var(--ink); }
-    main {
-      position: relative;
-      z-index: 1;
-      width: min(100% - 32px, 760px);
-      min-height: calc(100svh - 90px);
-      margin: 0 auto;
-      padding: clamp(28px, 6vw, 62px) 0 90px;
-    }
-    section { display: none; }
-    section.active { display: block; animation: page-in .65s cubic-bezier(.2,.75,.25,1) both; }
-    @keyframes page-in {
-      from { opacity: 0; transform: translateY(18px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      margin: 0 auto 12px;
-      padding: 5px 14px;
-      border: 1px solid rgba(15,118,110,.16);
-      border-radius: 999px;
-      color: var(--teal-dark);
-      background: rgba(15,118,110,.07);
-      font-size: .9rem;
-      font-weight: 800;
-    }
-    h1, h2, .display {
-      margin: 0;
-      font-family: "Aref Ruqaa", serif;
-      font-weight: 700;
-      line-height: 1.45;
-    }
-    h1 { font-size: clamp(3.2rem, 12vw, 6.1rem); }
-    h2 { margin-bottom: 12px; font-size: clamp(2.25rem, 8vw, 3.5rem); }
-    p { margin: 10px auto 0; color: var(--muted); }
-    .lead { max-width: 570px; font-size: clamp(1.05rem, 3.8vw, 1.28rem); }
-    .sun-wrap {
-      position: relative;
-      width: min(70vw, 330px);
-      height: 180px;
-      margin: 0 auto 8px;
-      overflow: hidden;
-    }
-    .sun {
-      position: absolute;
-      right: 50%;
-      bottom: 0;
-      width: 82%;
-      aspect-ratio: 2 / 1;
-      transform: translateX(50%);
-      border-radius: 999px 999px 0 0;
-      background: linear-gradient(180deg, #ffd36d, var(--sun));
-      box-shadow: 0 0 65px rgba(255,179,44,.28);
-      animation: sun-rise 1.8s cubic-bezier(.2,.7,.2,1) both;
-    }
-    .sun-horizon {
-      position: absolute;
-      right: 0;
-      bottom: 0;
-      width: 100%;
-      height: 6px;
-      border-radius: 9px;
-      background: var(--teal);
-    }
-    @keyframes sun-rise {
-      from { clip-path: inset(100% 0 0); transform: translate(50%, 34px); }
-      to { clip-path: inset(-2px 0 0); transform: translate(50%, 0); }
-    }
-    .actions { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
-    .btn {
-      display: inline-flex;
-      min-height: 48px;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 10px 25px;
-      border: 0;
-      border-radius: 999px;
-      color: #fff;
-      background: var(--teal);
-      box-shadow: 0 9px 22px rgba(15,118,110,.17);
-      cursor: pointer;
-      font-weight: 800;
-      text-decoration: none;
-      transition: transform .2s ease, background .2s ease, box-shadow .2s ease;
-    }
-    .btn:hover { transform: translateY(-3px); background: var(--teal-dark); box-shadow: 0 13px 26px rgba(15,118,110,.22); }
-    .btn.secondary { color: var(--ink); background: var(--paper); border: 1px solid var(--line); box-shadow: none; }
-    .btn.secondary:hover { background: #fff; }
-    .hero-card {
-      position: relative;
-      margin: 22px auto 0;
-      padding: clamp(22px, 5vw, 38px);
-      overflow: hidden;
-      border: 1px solid rgba(23,63,70,.08);
-      border-radius: var(--radius);
-      background: rgba(255,253,247,.88);
-      box-shadow: var(--shadow);
-    }
-    .hero-card::before, .hero-card::after {
-      position: absolute;
-      width: 130px;
-      height: 130px;
-      border: 1px solid rgba(255,179,44,.32);
-      border-radius: 50%;
-      content: "";
-      pointer-events: none;
-    }
-    .hero-card::before { top: -78px; right: -50px; }
-    .hero-card::after { bottom: -92px; left: -45px; }
-    .feature-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 24px; }
-    .feature {
-      padding: 18px 12px;
-      border: 1px solid var(--line);
-      border-radius: 20px;
-      background: rgba(255,255,255,.75);
-    }
-    .feature .symbol { display: block; margin-bottom: 5px; color: var(--coral); font-size: 1.55rem; }
-    .feature b { display: block; color: var(--teal); font-size: 1.08rem; }
-    .feature span:last-child { color: var(--muted); font-size: .9rem; }
-    .impact-list { display: grid; gap: 13px; margin: 26px 0 0; padding: 0; text-align: right; list-style: none; }
-    .impact-list li {
-      position: relative;
-      padding: 17px 20px 17px 17px;
-      border: 1px solid var(--line);
-      border-right: 5px solid var(--sun);
-      border-radius: 16px;
-      background: rgba(255,253,247,.9);
-      box-shadow: 0 8px 24px rgba(23,63,70,.045);
-    }
-    .impact-list b { display: block; margin-bottom: 2px; color: var(--teal); font: 700 1.55rem "Aref Ruqaa", serif; }
-    .message-card {
-      display: grid;
-      min-height: 190px;
-      place-items: center;
-      margin-top: 22px;
-      padding: 28px;
-      border: 1px solid rgba(15,118,110,.12);
-      border-radius: var(--radius);
-      background: var(--paper);
-      box-shadow: var(--shadow);
-      color: var(--ink);
-      font: 700 clamp(1.6rem, 6vw, 2.25rem)/1.9 "Aref Ruqaa", serif;
-    }
-    .message-card.pop { animation: message-pop .38s ease; }
-    @keyframes message-pop { 0% { opacity: .35; transform: scale(.96); } 100% { opacity: 1; transform: scale(1); } }
-    .message-hint { font-size: .95rem; }
-    .letter {
-      margin-top: 20px;
-      padding: clamp(22px, 5vw, 38px);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      background: var(--paper);
-      box-shadow: var(--shadow);
-      text-align: right;
-      font-size: 1.12rem;
-    }
-    .letter p { color: var(--ink); }
-    .signature { margin-top: 20px; color: var(--teal); font: 700 1.65rem "Aref Ruqaa", serif; text-align: left; }
-    .progress { width: min(220px, 60%); height: 5px; margin: 30px auto 0; overflow: hidden; border-radius: 99px; background: rgba(23,63,70,.1); }
-    .progress span { display: block; width: 20%; height: 100%; border-radius: inherit; background: var(--sun); transition: width .35s ease; }
-    .floating-dot {
-      position: fixed;
-      z-index: 0;
-      bottom: -24px;
-      border-radius: 50%;
-      background: var(--coral);
-      opacity: .23;
-      pointer-events: none;
-      animation: float-up linear forwards;
-    }
-    @keyframes float-up { to { transform: translateY(-110svh) rotate(180deg); opacity: 0; } }
-    .footer-note { margin-top: 32px; color: #829397; font-size: .85rem; }
-    @media (max-width: 560px) {
-      body { font-size: 1rem; }
-      .site-nav { width: calc(100% - 20px); border-radius: 22px; gap: 3px; }
-      .site-nav a { padding: 6px 10px; font-size: .86rem; }
-      main { width: min(100% - 24px, 760px); padding-top: 34px; }
-      .sun-wrap { height: 145px; }
-      .feature-grid { gap: 7px; }
-      .feature { padding: 13px 7px; border-radius: 15px; }
-      .feature span:last-child { font-size: .8rem; }
-      .btn { padding-inline: 20px; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
-      .floating-dot { display: none; }
-    }
+    :root{--ink:#263b3a;--muted:#687b76;--cream:#fff8f1;--paper:#fffdf9;--teal:#438b82;--teal-dark:#286b65;--peach:#f4b18b;--line:#eadfd5;--shadow:0 22px 65px #34534a16}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:"Tajawal",sans-serif;background:radial-gradient(circle at 10% 12%,#f9dfce 0,transparent 24rem),radial-gradient(circle at 90% 35%,#dceee7 0,transparent 26rem),var(--cream);min-height:100vh}
+    a{color:inherit}.wrap{width:min(960px,calc(100% - 36px));margin:auto}.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0}.brand{font-weight:800;letter-spacing:.2px}.brand span{color:var(--teal)}.pill{border:1px solid #d9e5dd;background:#ffffffa8;border-radius:99px;padding:9px 15px;color:var(--teal-dark);font-size:.9rem}
+    main{padding:30px 0 76px}.hero{text-align:center;padding:clamp(36px,7vw,76px) 22px 48px}.eyebrow{display:inline-flex;gap:8px;align-items:center;background:#fff;border:1px solid var(--line);padding:9px 16px;border-radius:99px;color:var(--teal-dark);font-weight:700;font-size:.92rem}.hero h1{font-family:"Aref Ruqaa",serif;font-size:clamp(3.2rem,9vw,6.2rem);line-height:1.2;margin:20px 0 12px;font-weight:700}.hero h1 span{color:var(--teal)}.hero p{max-width:610px;margin:0 auto;color:var(--muted);font-size:clamp(1.05rem,2.5vw,1.25rem);line-height:2}
+    .card{max-width:760px;margin:0 auto;background:#fffdf9eF;border:1px solid #eadfd5;border-radius:30px;padding:clamp(24px,5vw,52px);box-shadow:var(--shadow);position:relative;overflow:hidden}.card:before{content:"";position:absolute;width:190px;height:190px;border:1px solid #e7cdbb;border-radius:50%;top:-115px;left:-70px}.note{font-size:1.13rem;line-height:2.25;color:#435652}.note p{margin:0 0 18px}.salute{font-family:"Aref Ruqaa",serif;font-size:2rem;color:var(--teal-dark);margin-bottom:18px!important}.highlight{color:var(--teal-dark);font-weight:800;background:linear-gradient(transparent 60%,#dceee7 60%)}.sign{font-family:"Aref Ruqaa",serif;font-size:1.8rem;text-align:left;color:var(--teal-dark);margin-top:30px}
+    .quote{margin:30px auto 0;max-width:760px;text-align:center;padding:24px 18px;color:var(--teal-dark);font-family:"Aref Ruqaa",serif;font-size:clamp(1.4rem,3vw,2rem);line-height:1.8}.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{border:0;border-radius:14px;padding:14px 22px;font:700 1rem "Tajawal";cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px)}.primary{background:var(--teal);color:white;box-shadow:0 9px 24px #438b8230}.secondary{background:#fff;border:1px solid var(--line);color:var(--teal-dark)}.hidden-message{display:none;margin:20px auto 0;max-width:650px;text-align:center;background:#eef6f1;border:1px solid #d5e7dc;padding:20px;border-radius:18px;line-height:1.9;color:#315e54}.hidden-message.show{display:block;animation:appear .5s ease}
+    footer{text-align:center;color:var(--muted);padding:0 18px 35px;font-size:.92rem}.tiny{font-size:.86rem;color:#82918b;margin-top:10px}
+    .spark{position:fixed;pointer-events:none;z-index:5;font-size:18px;animation:float 2.2s ease-out forwards}@keyframes float{0%{opacity:0;transform:translateY(12px) scale(.7)}15%{opacity:1}100%{opacity:0;transform:translateY(-110px) rotate(24deg) scale(1.25)}}@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+    @media(max-width:600px){.top{padding:16px 0}.pill{font-size:.8rem}.hero{padding-top:38px}.card{border-radius:23px}.note{font-size:1.04rem}.sign{text-align:right}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
   </style>
 </head>
 <body>
-  <nav class="site-nav" id="nav" aria-label="القائمة الرئيسية">
-    <a href="#home">الرئيسية</a>
-    <a href="#impact">أثرك</a>
-    <a href="#cheer">رسالة ليكي</a>
-    <a href="#letter">كلمة مني</a>
-  </nav>
+  <div class="wrap">
+    <header class="top">
+      <div class="brand">كلمة من القلب <span>🤍</span></div>
+      <div class="pill">لصديقة غالية</div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="eyebrow">رسالة صغيرة… بمعنى كبير ✨</div>
+        <h1>شكرًا يا <span>بسنت</span></h1>
+        <p>في ناس وجودها بيعدّي في حياتنا عادي، وفي ناس بتسيب أثر حلو يفضل جوانا… وإنتِ من الناس اللي وجودهم فرّق بجد.</p>
+      </section>
 
-  <main>
-    <section id="intro" aria-labelledby="intro-title">
-      <div class="sun-wrap" aria-hidden="true"><div class="sun"></div><div class="sun-horizon"></div></div>
-      <p class="eyebrow">رسالة صغيرة من القلب</p>
-      <h1 id="intro-title">يا بسنت</h1>
-      <p class="lead">في ناس بتعدّي في حياتنا، وفي ناس بتسيب أثر جميل يفضل معانا.</p>
-      <div class="actions"><a class="btn" href="#home">ابدئي الحكاية <span aria-hidden="true">←</span></a></div>
-      <div class="progress" aria-hidden="true"><span id="progress"></span></div>
-    </section>
-
-    <section id="home" aria-labelledby="home-title">
-      <p class="eyebrow">حاجة حلوة لازم تتقال</p>
-      <h1 id="home-title">شكرًا لأنك فرّقتي</h1>
-      <div class="hero-card">
-        <p class="lead">الموقع ده من كيرلس، عشان يقولك شكرًا، ويفكّرك إن تشجيعك وكلامك الحلو ليهم قيمة كبيرة.</p>
-        <div class="feature-grid">
-          <div class="feature"><span class="symbol" aria-hidden="true">✦</span><b>أثر جميل</b><span>بيفضل موجود</span></div>
-          <div class="feature"><span class="symbol" aria-hidden="true">☀</span><b>طاقة حلوة</b><span>بتشجع على البداية</span></div>
-          <div class="feature"><span class="symbol" aria-hidden="true">♡</span><b>امتنان</b><span>يستاهل يتقال</span></div>
+      <article class="card">
+        <div class="note">
+          <p class="salute">يا بسنت،</p>
+          <p>يمكن الكلام مش هيعرف يوصف كل اللي جوايا، بس كان لازم أقولك: <span class="highlight">شكرًا إنك موجودة في حياتي.</span></p>
+          <p>شكرًا على كل مرة سمعتي فيها، وعلى كل كلمة حلوة قلتيها في وقت كنت محتاج أسمعها، وعلى كل موقف بسيط يمكن إنتِ نسيتيه، لكنه بالنسبالي كان فارق.</p>
+          <p>صداقتك علمتني إن وجود شخص صادق جنبك ممكن يغيّر حاجات كتير. إنتِ ساعدتيني أشوف أيام كتير بشكل أحسن، وخلّتيني أفتكر إن لسه في ناس جميلة تستاهل التقدير.</p>
+          <p>مش بقول إنك مسؤولة عن سعادتي أو إن لازم تعملي أي حاجة زيادة؛ أنا بس ممتن لكل حاجة حلوة قدمتيها، ولكونك على طبيعتك.</p>
+          <p>أتمنى لك من قلبي أيام مليانة راحة ونجاح وضحك، وإنك تلاقي دايمًا ناس تقدّرك وتعاملك بالخير اللي بتقدميه.</p>
+          <p><span class="highlight">شكرًا لأنك كنتِ فرق حلو في حياتي، وشكرًا على صداقتك يا بسنت.</span></p>
+          <div class="sign">— كيرلس</div>
         </div>
-      </div>
+      </article>
+
+      <div class="quote">"بعض الأشخاص لا يحتاجون إلى فعل أشياء عظيمة… يكفي أن وجودهم يجعل الحياة ألطف."</div>
       <div class="actions">
-        <a class="btn" href="#impact">اكتشفي أثرك</a>
-        <a class="btn secondary" href="#cheer">رسالة ليكي</a>
+        <button class="btn primary" id="thanksBtn" type="button">اضغطي هنا لو وصلتك الرسالة 🤍</button>
+        <button class="btn secondary" id="copyBtn" type="button">انسخي جملة الشكر</button>
       </div>
-      <div class="progress" aria-hidden="true"><span></span></div>
-    </section>
-
-    <section id="impact" aria-labelledby="impact-title">
-      <p class="eyebrow">الحاجات الصغيرة بتفرق</p>
-      <h2 id="impact-title">أثرك فيا</h2>
-      <p class="lead">يمكن تكون حاجات بسيطة بالنسبالك، بس بالنسبالي كان ليها معنى كبير.</p>
-      <ol class="impact-list">
-        <li><b>صدّقتي فيا</b>في وقت ما كنتش مصدّق في نفسي أوي.</li>
-        <li><b>شجّعتيني أكمّل</b>كل ما فكرت أقف، كلامك كان بيفكرني إني أقدر أحاول تاني.</li>
-        <li><b>خلّيتيني أحسن</b>بقيت بحاول أكتر، وأتعلم من كل خطوة.</li>
-      </ol>
-      <div class="actions"><a class="btn" href="#cheer">ودلوقتي رسالة ليكي</a></div>
-      <div class="progress" aria-hidden="true"><span></span></div>
-    </section>
-
-    <section id="cheer" aria-labelledby="cheer-title">
-      <p class="eyebrow">احتفظي بالكلام ده</p>
-      <h2 id="cheer-title">رسالة ليكي وقت ما تحتاجيها</h2>
-      <p class="lead">كل مرة تضغطي على الزرار هتظهرلك رسالة جديدة.</p>
-      <div class="message-card" id="msg" aria-live="polite" aria-atomic="true">إنتي أقوى مما فاكرة، وخطواتك الصغيرة بتوصّلك.</div>
-      <p class="message-hint">خدي نفس، وافتكري إن مش لازم كل حاجة تحصل مرة واحدة.</p>
-      <div class="actions">
-        <button class="btn" id="next" type="button">رسالة جديدة <span aria-hidden="true">✦</span></button>
-        <a class="btn secondary" href="#letter">كمّلي</a>
-      </div>
-      <div class="progress" aria-hidden="true"><span></span></div>
-    </section>
-
-    <section id="letter" aria-labelledby="letter-title">
-      <p class="eyebrow">آخر صفحة، بس مش آخر الكلام الحلو</p>
-      <h2 id="letter-title">كلمة مني</h2>
-      <div class="letter">
-        <p>بسنت، يمكن ما تكونيش واخدة بالك قد إيه تشجيعك فرّق معايا. حبيت أعملك حاجة بسيطة أقولك بيها شكرًا، وأتمنالك كل خير ونجاح، وإنك تفضلي دايمًا مؤمنة بنفسك وبقدرتك على تحقيق اللي بتتمنيه.</p>
-        <p>خليكي فاكرة إنك تستاهلي كل حاجة حلوة، وإن كل خطوة بتاخديها لقدّام ليها قيمة.</p>
-        <div class="signature">بكل تقدير، كيرلس</div>
-      </div>
-      <div class="actions">
-        <button class="btn" id="party" type="button">شكرًا يا بسنت ✨</button>
-        <a class="btn secondary" href="#intro">ابدئي من الأول</a>
-      </div>
-      <p class="footer-note">اتمنى يومك يكون مليان حاجات تفرّحك ☀</p>
-      <div class="progress" aria-hidden="true"><span></span></div>
-    </section>
-  </main>
-
+      <div class="hidden-message" id="extra" aria-live="polite">وأهم حاجة… أتمنى تفضلي دايمًا مبسوطة، وفخورة بنفسك، وعارفة إنك شخص ليه أثر جميل. شكرًا يا بسنت 🌷</div>
+      <p class="tiny" style="text-align:center">رسالة تقدير لصداقة غالية، من غير مناسبة… لمجرد إن الشكر يستاهل يتقال.</p>
+    </main>
+    <footer>بكل تقدير وامتنان · 🤍</footer>
+  </div>
   <script>
-    (() => {
-      "use strict";
-      const pages = ["intro", "home", "impact", "cheer", "letter"];
-      const nav = document.getElementById("nav");
-      const progress = document.getElementById("progress");
-      const message = document.getElementById("msg");
-      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-      function showPage() {
-        const requested = location.hash.replace("#", "");
-        const page = pages.includes(requested) ? requested : "intro";
-        document.querySelectorAll("main section").forEach(section => {
-          const active = section.id === page;
-          section.classList.toggle("active", active);
-          section.setAttribute("aria-hidden", String(!active));
-        });
-        nav.classList.toggle("visible", page !== "intro");
-        nav.querySelectorAll("a").forEach(link => {
-          if (link.hash === `#${page}`) link.setAttribute("aria-current", "page");
-          else link.removeAttribute("aria-current");
-        });
-        if (progress) progress.style.width = `${((pages.indexOf(page) + 1) / pages.length) * 100}%`;
-        window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
+    const extra=document.getElementById('extra');
+    document.getElementById('thanksBtn').addEventListener('click',()=>{
+      extra.classList.add('show');
+      const symbols=['🤍','🌷','✨','💚','✦'];
+      for(let i=0;i<18;i++){
+        const el=document.createElement('span');el.className='spark';el.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+        el.style.left=(8+Math.random()*84)+'vw';el.style.top=(48+Math.random()*38)+'vh';el.style.animationDelay=(Math.random()*.5)+'s';document.body.appendChild(el);setTimeout(()=>el.remove(),2800);
       }
-
-      window.addEventListener("hashchange", showPage);
-      showPage();
-
-      const messages = [
-        "إنتي أقوى مما فاكرة، حتى في الأيام اللي بتحسي فيها إن الطريق طويل.",
-        "خطوة صغيرة النهارده أحسن من الوقوف في مكانك.",
-        "تعبك ومجهودك ليهم قيمة، فمتقلليش أبدًا من نفسك.",
-        "وجودك وكلامك الحلو ممكن يفرقوا أكتر مما تتخيلي.",
-        "الغلط مش نهاية الطريق، ده فرصة نتعلم ونبدأ من جديد.",
-        "حلمك يستاهل إنك تدي لنفسك فرصة وتحاولي تاني.",
-        "متقارنيش رحلتك بحد؛ كل واحد ليه وقته وطريقه.",
-        "افتكري تحتفلي بكل إنجاز، حتى لو كان صغير."
-      ];
-      let previousMessage = -1;
-      document.getElementById("next").addEventListener("click", () => {
-        let nextIndex;
-        do { nextIndex = Math.floor(Math.random() * messages.length); }
-        while (messages.length > 1 && nextIndex === previousMessage);
-        previousMessage = nextIndex;
-        message.textContent = messages[nextIndex];
-        message.classList.remove("pop");
-        void message.offsetWidth;
-        message.classList.add("pop");
-      });
-
-      function createDot() {
-        if (reduceMotion) return;
-        const dot = document.createElement("i");
-        const size = 7 + Math.random() * 13;
-        dot.className = "floating-dot";
-        dot.setAttribute("aria-hidden", "true");
-        dot.style.width = `${size}px`;
-        dot.style.height = `${size}px`;
-        dot.style.right = `${Math.random() * 96}%`;
-        dot.style.animationDuration = `${11 + Math.random() * 12}s`;
-        document.body.appendChild(dot);
-        dot.addEventListener("animationend", () => dot.remove(), { once: true });
-      }
-      for (let i = 0; i < 9; i++) createDot();
-
-      document.getElementById("party").addEventListener("click", () => {
-        if (reduceMotion) return;
-        for (let i = 0; i < 28; i++) {
-          window.setTimeout(createDot, i * 45);
-        }
-      });
-    })();
+    });
+    document.getElementById('copyBtn').addEventListener('click',async()=>{
+      const text='شكرًا لأنك كنتِ فرق حلو في حياتي، وشكرًا على صداقتك يا بسنت. 🤍';
+      const btn=document.getElementById('copyBtn');
+      try{await navigator.clipboard.writeText(text);btn.textContent='اتنسخت الجملة ✓';}
+      catch(e){btn.textContent='شكرًا يا بسنت 🤍';}
+      setTimeout(()=>btn.textContent='انسخي جملة الشكر',2200);
+    });
   </script>
 </body>
 </html>
